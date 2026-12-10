@@ -6,7 +6,7 @@
 - Leaves home ~5:30am on office days. Commutes by mototaxi or car if heavy rain
 - Has GoTyme bank account (receives InstaPay from RA)
 - Income: bi-weekly (Thu/Fri schedule). P21,000 noted
-- Birthday: June 6
+- Birthday: June 9
 - Belle bot (@arabelle01_bot) -- her personal Telegram assistant, runs on Opus
 - Personality: warm, caring, practical. Loves K-drama, cooking, family time
 
